@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.19.2"},"description":"Task manager with priorities, due dates and filters","main":"server.js","name":"task-manager","scripts":{"start":"node server.js"},"version":"1.0.0"}
