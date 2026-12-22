@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Task Manager</h1>
+    <p class="tagline">Plan your day. Finish what matters first.</p>
+
+    <section class="stats">
+      <div class="card"><span id="pending">0</span><label>Pending</label></div>
+      <div class="card"><span id="done">0</span><label>Done</label></div>
+      <div class="card"><span id="overdue">0</span><label>Overdue</label></div>
+    </section>
+
+    <section class="panel">
+      <h2>Add task</h2>
+      <form id="taskForm" class="form-grid">
+        <label>Title <input type="text" id="title" placeholder="e.g. Revise DSA notes" required /></label>
+        <label>Priority
+          <select id="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </label>
+        <label>Due date <input type="date" id="dueDate" /></label>
+        <label>Description <input type="text" id="description" placeholder="Optional details" /></label>
+        <button type="submit">Add task</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="row">
+        <h2>Tasks</h2>
+        <div class="filters">
+          <button data-filter="all" class="active">All</button>
+          <button data-filter="pending">Pending</button>
+          <button data-filter="done">Done</button>
+        </div>
+      </div>
+      <ul id="taskList" class="list"></ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+* { box-sizing: border-box; margin: 0; font-family: system-ui, Arial, sans-serif; }
+body { background: #10131c; color: #e9ebf5; padding: 24px 16px; }
+.container { max-width: 720px; margin: 0 auto; }
+h1 { font-size: 2rem; }
+.tagline { color: #97a0b8; margin: 6px 0 20px; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 16px; }
+.card { background: #1a1f2e; border-radius: 12px; padding: 16px; text-align: center; }
+.card span { display: block; font-size: 2rem; font-weight: 700; color: #6c8cff; }
+.card label { color: #97a0b8; font-size: 0.85rem; }
+.panel { background: #1a1f2e; border-radius: 12px; padding: 20px; margin-bottom: 16px; }
+.panel h2 { font-size: 1.1rem; margin-bottom: 14px; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.form-grid label { color: #97a0b8; font-size: 0.9rem; }
+.form-grid input, .form-grid select {
+  display: block; width: 100%; margin-top: 6px; padding: 10px; border-radius: 8px;
+  border: 1px solid #2c3450; background: #10131c; color: #e9ebf5; }
+button { background: #6c8cff; color: #0a0e1a; border: 0; border-radius: 8px;
+  padding: 12px 20px; font-weight: 700; cursor: pointer; align-self: end; }
+button:hover { background: #8aa5ff; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.filters button { background: #232a42; color: #c6cdea; padding: 8px 14px; }
+.filters button.active { background: #6c8cff; color: #0a0e1a; }
+.list { list-style: none; }
+.list li { display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  padding: 12px 0; border-bottom: 1px solid #2c3450; }
+.list li.done b { text-decoration: line-through; color: #97a0b8; }
+.list small { color: #97a0b8; display: block; margin-top: 2px; }
+.badge { border-radius: 999px; padding: 2px 10px; font-size: 0.8rem; text-transform: capitalize; }
+.badge.high { background: #4a2230; color: #ff8fa8; }
+.badge.medium { background: #4a3d22; color: #ffd28f; }
+.badge.low { background: #22402e; color: #8fe3ae; }
+.overdue-text { color: #ff8fa8 !important; }
+.actions button { background: transparent; color: #8aa5ff; padding: 4px 8px; }
+.actions .delete { color: #ff6b6b; }
+@media (max-width: 560px) { .form-grid, .stats { grid-template-columns: 1fr; } }
